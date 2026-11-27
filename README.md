@@ -20,11 +20,15 @@ Unlike traditional intercepting proxies such as BurpSuite, this lightweight pene
 
 ## Install
 
-### From a release
+### Browser stores
 
-**Chrome:** Download and extract the Chrome ZIP from [GitHub Releases](https://github.com/4xura/hack-devtools/releases/latest). In `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the extracted folder.
+- **Chrome** — [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/hack-devtools/nodpmolgmgenenpifaiigicoijcpaolj).
+- **Firefox** — Open the [Hack-DevTools Mozilla Add-ons page](https://addons.mozilla.org/en-US/firefox/addon/hack-devtools/) in Firefox and select **Add to Firefox**.
 
-**Firefox:** Install [Hack-DevTools from Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/hack-devtools/).
+### GitHub release files
+
+- **Chrome** — Download and extract the Chrome ZIP from [GitHub Releases](https://github.com/4xura/hack-devtools/releases/latest). In `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the extracted folder.
+- **Firefox** — Download the [Mozilla-signed XPI](https://github.com/4xura/hack-devtools/releases/download/v1.2.5/hack-devtools-firefox-1.2.5-signed.xpi). In `about:addons`, open the gear menu, choose **Install Add-on From File…**, and select the XPI.
 
 ### Build from source
 
